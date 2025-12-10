@@ -39,6 +39,16 @@ cor(data$bodyfat_brozek, data$abdomen_cm)
 cor(data$bodyfat_brozek, data$weight)
 cor(data$bodyfat_brozek, data$neck_cm)
 cor(data$bodyfat_brozek, data$height)
+cor(data$bodyfat_brozek, data$wrist_cm)
+cor(data$bodyfat_brozek, data$biceps_cm)
+cor(data$bodyfat_brozek, data$knee_cm)
+cor(data$bodyfat_brozek, data$forearm_cm)
+cor(data$bodyfat_brozek, data$hip_cm)
+cor(data$bodyfat_brozek, data$chest_cm)
+cor(data$bodyfat_brozek, data$ankle_cm)
+cor(data$bodyfat_brozek, data$thigh_cm)
+
+
 
 #scatterplots
 install.packages("ggplot2")
@@ -65,5 +75,5 @@ simpmodel <- lm(bodyfat_brozek ~ abdomen_cm, data=data)
 summary(simpmodel)
 
 #multiple regression
-multmodel <- lm(bodyfat_brozek ~ age + weight + height + abdomen_cm + chest_cm + hip_cm, data=data)
+multmodel <- lm(bodyfat_brozek ~ knee_cm + weight + height + abdomen_cm + chest_cm + hip_cm + wrist_cm + biceps_cm + thigh_cm + forearm_cm + ankle_cm + neck_cm, data=data)
 summary(multmodel)
